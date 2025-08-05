@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Action cho Tree + Form View (menu "Tất cả") -->
+    <record id="action_picare_product" model="ir.actions.act_window">
+        <field name="name">Quản lý sản phẩm</field>
+        <field name="res_model">picare.product</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Action cho Kanban View (menu "Sản phẩm") -->
+    <record id="action_picare_product_kanban" model="ir.actions.act_window">
+        <field name="name">Sản phẩm</field>
+        <field name="res_model">picare.product</field>
+        <field name="view_mode">kanban,form</field>
+    </record>
+
+</odoo>

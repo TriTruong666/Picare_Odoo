@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Menu cha, hiển thị dạng Kanban -->
+    <menuitem id="picare_product_root" name="Sản phẩm" sequence="10" action="action_picare_product_kanban"/>
+
+    <!-- Menu con, dạng list Excel -->
+    <menuitem id="picare_list_product" name="Quản lý" parent="picare_product_root" sequence="20"/>
+    <menuitem id="picare_list_all_product" name="Tất cả" action="action_picare_product" parent="picare_list_product" sequence="30"/>
+</odoo>

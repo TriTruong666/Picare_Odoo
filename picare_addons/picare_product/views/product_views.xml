@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Form View -->
+    <record id="view_form_picare_product" model="ir.ui.view">
+        <field name="name">picare.product.form</field>
+        <field name="model">picare.product</field>
+        <field name="arch" type="xml">
+            <form string="Picare Product">
+                <sheet>
+                    <group>
+                        <field name="productName"/>
+                        <field name="price"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Tree View -->
+    <record id="view_tree_picare_product" model="ir.ui.view">
+        <field name="name">picare.product.tree</field>
+        <field name="model">picare.product</field>
+        <field name="arch" type="xml">
+            <tree string="Picare Product List">
+                <field name="productName"/>
+                <field name="price"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Kanban View -->
+    <record id="view_kanban_picare_product" model="ir.ui.view">
+        <field name="name">picare.product.kanban</field>
+        <field name="model">picare.product</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_example" string="Sản phẩm dạng thẻ">
+                <field name="productName"/>
+                <field name="price"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_card oe_kanban_global_click">
+                            <strong>
+                                <field name="productName"/>
+                            </strong>
+                            <br/>
+                            <span>Giá: <field name="price"/>
+ VNĐ</span>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+</odoo>

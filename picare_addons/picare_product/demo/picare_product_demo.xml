@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="product_demo_1" model="picare.product">
+        <field name="productName">Oxy nước cho cá</field>
+        <field name="price">50000</field>
+    </record>
+
+    <record id="product_demo_2" model="picare.product">
+        <field name="productName">Thức ăn Koi cao cấp</field>
+        <field name="price">120000</field>
+    </record>
+
+    <record id="product_demo_3" model="picare.product">
+        <field name="productName">Thiết bị lọc hồ</field>
+        <field name="price">2500000</field>
+    </record>
+</odoo>

@@ -1,0 +1,1 @@
+from . import picare_product_templates
